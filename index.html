@@ -92,7 +92,7 @@ h1{font:700 50px/1.25 var(--serif);letter-spacing:-.08em;margin-left:-.04em}
 .phones small{font-size:12px;font-weight:650;letter-spacing:.05em}
 .clock{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);display:flex;align-items:center;gap:5px}
 .clock .i{width:14px;height:14px}
-.networks{gap:24px;font-size:14px;font-weight:550;margin-top:10px}
+.networks{gap:0 clamp(11px,2vw,21px);flex-wrap:wrap;font-size:14px;font-weight:550;margin-top:10px}
 .networks a{display:flex;align-items:center;gap:5px;padding:10px 0}
 .networks .i{width:14px;height:14px}
 .shelf{padding:0 var(--pad) 0 calc(var(--pad) * .87);margin:36px 0 38px;border-left:1px solid var(--rule);min-width:0}
@@ -108,11 +108,6 @@ h2{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.015em;margin:
 .desc{display:block;font-size:13px;line-height:1.55;color:var(--muted);margin-top:4px;letter-spacing:-.015em}
 .cover{display:flex;flex:none;width:42px;height:57px;background:#ede5d1;box-shadow:0 2px 4px #2b403626,inset 1px 0 1px #0002;position:relative;border-radius:1px 3px 3px 1px;justify-content:center;align-items:flex-start;overflow:hidden;font:400 17px/1.2 var(--serif);padding-top:5px;letter-spacing:-.05em;isolation:isolate}
 .cover:before{content:"";position:absolute;top:0;bottom:0;left:2px;width:2px;border-left:1px solid #0002;border-right:1px solid #fff3}
-.cover.one{background:#fbf5ea}
-.cover.one:after{content:"";background:var(--sea) 20% bottom/auto 100%;inset:12px 0 0;position:absolute;z-index:-1;mask-image:linear-gradient(transparent,#000 40%)}
-.cover.two{background:#a74e31;color:#fff2d7;font:italic 18px Script,Georgia,serif}
-.cover.two svg,.cover.three svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.cover.three{background:linear-gradient(155deg,#13253a 15%,#2f455a 73%,#b48661)}
 .web{padding:10px 0;gap:15px}
 .web .title{font-size:15px;font-weight:500}
 .web .no{font-size:12px;color:#687972;letter-spacing:.06em}
@@ -164,6 +159,8 @@ h2{margin:22px 0 6px}.work{gap:14px}
 [lang=en] h1{font-size:25px}[lang=en] .brand{font-size:13px}[lang=en] .script{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:374px){.networks{font-size:13px;gap:0 11px}.networks a{gap:3px}.networks .i{width:12px;height:12px}}
+.cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.cover:before{z-index:1}
 </style>
 <!-- Noto CJK © 2017-2024 Adobe (http://www.adobe.com/). Subset fonts.
 Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
@@ -303,7 +300,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></div>
 <p class="tagline" data-en="I write essays and novels inspired by life in Korea and New Zealand.">한국과 뉴질랜드에서 만난 사람과 풍경을<br>에세이와 소설에 담습니다.</p>
 <div class="buttons">
-<a id="save" download="SolByeol_Contact.vcf" href="data:text/vcard;charset=utf-8;base64,QkVHSU46VkNBUkQNClZFUlNJT046My4wDQpGTjrshpTrs4QgKFNvbCBCeWVvbCAvIEpvbm55IExpbSkNCk46TGltO0pvbm55Ozs7DQpPUkc67IaU67OE7J2YIOyLnOqwhA0KVElUTEU67IaU67OE7J2YIOyLnOqwhCDrjIDtkZwgfCDsnpHqsIAgV3JpdGVyIHwgUGguRC4gaW4gTGlmZSBTY2llbmNlIHwgTS5CDQogLkEuDQpFTUFJTDtUWVBFPUlOVEVSTkVUOmNvbnRhY3RAc29sYnllb2xzaWdhbi5jb20NClRFTDtUWVBFPUNFTEw6KzgyLTEwLTIyMDAtODIzMQ0KVEVMO1RZUEU9Q0VMTDorNjQtMjctNTE3LTgzNzkNClVSTDpodHRwczovL2psaW0xODAtb3NzLmdpdGh1Yi5pby9kaWdpdGFsLWNhcmQvDQpVUkw6aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2pvbm55LWxpbS0xMzZiYjY0NA0KVVJMOmh0dHBzOi8vd3d3LnRocmVhZHMuY29tL0BjYW5neW9uZzc3DQpVUkw6aHR0cHM6Ly95b3V0dWJlLmNvbS9AaGlkZGVuc3RvY2tzDQpVUkw6aHR0cHM6Ly9ibG9nLm5hdmVyLmNvbS93YWxsZ2FzdG9ja2xhYg0KVVJMOmh0dHBzOi8vYmxvZy5uYXZlci5jb20vaGVhbHRoeWxpZmUxMDBndWlkZQ0KVVJMOmh0dHBzOi8vcGxheS5nb29nbGUuY29tL3N0b3JlL2FwcHMvZGV0YWlscz9pZD1jb20uc29sYnllb2xzaWdhbi5wbGFudGNoDQogZWNrDQpOT1RFOu2VnOq1reqzvCDribTsp4jrnpzrk5zrpbwg7J6H64qUIOydtOyVvOq4sOulvCDsk7DripQg7J6R6rCALlxuXG5DcmVkZW4NCiB0aWFsczogUGguRC4gaW4gTGlmZSBTY2llbmNlXCwgTS5CLkEuIGluIEJ1c2luZXNzIE1hbmFnZW1lbnRcLCBFc3NheWlzdCAmIA0KIE5vdmVsaXN0XCwgQ2VydGlmaWVkIENvZmZlZSBCYXJpc3RhXCwgV2luZSBTb21tZWxpZXJcLCBDb250ZW50IENyZWF0b3JcblxuDQog7Lac7YyQIOyeke2SiDpcbi0g66eI7Z2U7J286rOxIOyCtuydmCDsp4Drj4Trpbwg67CU6r6464ukICjqtZDrs7TrrLjqs6ApXG4NCiAtIEZvcnR5LVNldmVuOiBSZXdyaXRpbmcgdGhlIE1hcCBvZiBMaWZlIChBbWF6b24pXG4tIFRoZSBBZ2UgV2hlbiBTdGFycyBEaQ0KIHNhcHBlYXJlZDogU2Vhc29uIDEgKEFtYXpvbiBLaW5kbGUpXG4tIOuEpOydtOuyhCDsm7nshozshKQ6IOuFvOusuOqzteyepSAzDQogODcwXCwg6rKA7J2AIOyXsOq1rOyLpFwsIOuzhOydtCDsgqzrnbzsp4Qg7Iuc64yAXG5cbuy9mO2FkOy4oCAmIOyxhOuEkDpcbi0NCiAgWW91VHViZTog7JuU6rCA7J2YIOuvuOyVhOuTpCAoSGlkZGVuIFN0b2Nrcylcbi0g64Sk7J2067KEIOu4lOuhnOq3uDog7ZmcDQog6riw7LCo6rKMIOuwseyEuOq5jOyngCAo64W47J24IOqxtOqwleq0gOumrClcbi0g64Sk7J2067KEIOu4lOuhnOq3uDog7JuUDQog6rCA7J2YIOuvuOyVhOuTpFxuXG7slbE6XG4tIFBsYW50Q2hlY2sgKEdvb2dsZSBQbGF5KVxuXG5QZW4gTmFtZXM6IOyGlOuzhCANCiAoU29sIEJ5ZW9sKVwsIEx5cmEgUy4gV29vZFxuU29jaWFsOiBAY2FuZ3lvbmc3NyAoVGhyZWFkcykNCkVORDpWQ0FSRA0K" class="btn primary"><svg aria-hidden="true" class="i add"><use href="#add"/></svg><span data-en="Save contact">연락처 저장</span></a>
+<a id="save" download="SolByeol_Contact.vcf" href="data:text/vcard;charset=utf-8;base64,QkVHSU46VkNBUkQNClZFUlNJT046My4wDQpGTjrshpTrs4QgKFNvbCBCeWVvbCAvIEpvbm55IExpbSkNCk46TGltO0pvbm55Ozs7DQpPUkc67IaU67OE7J2YIOyLnOqwhA0KVElUTEU67IaU67OE7J2YIOyLnOqwhCDrjIDtkZwgfCDsnpHqsIAgV3JpdGVyIHwgUGguRC4gaW4gTGlmZSBTY2llbmNlIHwgTS5CDQogLkEuDQpFTUFJTDtUWVBFPUlOVEVSTkVUOmNvbnRhY3RAc29sYnllb2xzaWdhbi5jb20NClRFTDtUWVBFPUNFTEw6KzgyLTEwLTIyMDAtODIzMQ0KVEVMO1RZUEU9Q0VMTDorNjQtMjctNTE3LTgzNzkNClVSTDpodHRwczovL3NvbGJ5ZW9sc2lnYW4uY29tLw0KVVJMOmh0dHBzOi8vamxpbTE4MC1vc3MuZ2l0aHViLmlvL2RpZ2l0YWwtY2FyZC8NClVSTDpodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vam9ubnktbGltLTEzNmJiNjQ0DQpVUkw6aHR0cHM6Ly93d3cudGhyZWFkcy5jb20vQGNhbmd5b25nNzcNClVSTDpodHRwczovL3lvdXR1YmUuY29tL0BoaWRkZW5zdG9ja3MNClVSTDpodHRwczovL2Jsb2cubmF2ZXIuY29tL3dhbGxnYXN0b2NrbGFiDQpVUkw6aHR0cHM6Ly9ibG9nLm5hdmVyLmNvbS9oZWFsdGh5bGlmZTEwMGd1aWRlDQpVUkw6aHR0cHM6Ly9wbGF5Lmdvb2dsZS5jb20vc3RvcmUvYXBwcy9kZXRhaWxzP2lkPWNvbS5zb2xieWVvbHNpZ2FuLnBsYW50Y2gNCiBlY2sNCk5PVEU67ZWc6rWt6rO8IOuJtOyniOuenOuTnOulvCDsnofripQg7J207JW86riw66W8IOyTsOuKlCDsnpHqsIAuXG5cbkNyZWRlbg0KIHRpYWxzOiBQaC5ELiBpbiBMaWZlIFNjaWVuY2VcLCBNLkIuQS4gaW4gQnVzaW5lc3MgTWFuYWdlbWVudFwsIEVzc2F5aXN0ICYgDQogTm92ZWxpc3RcLCBDZXJ0aWZpZWQgQ29mZmVlIEJhcmlzdGFcLCBXaW5lIFNvbW1lbGllclwsIENvbnRlbnQgQ3JlYXRvclxuXG4NCiDstpztjJAg7J6R7ZKIOlxuLSDrp4jtnZTsnbzqs7FcLCDsgrbsnZgg7KeA64+E66W8IOuwlOq+uOuLpCEgKOq1kOuztOusuOqzoA0KIClcbi0gRm9ydHktU2V2ZW46IFJld3JpdGluZyBMaWZl4oCZcyBNYXAgKEFtYXpvbilcbi0gVGhlIEFnZSBXaGVuIFN0YXJzIERpDQogc2FwcGVhcmVkOiBTZWFzb24gMSAoQW1hem9uIEtpbmRsZSlcbi0g64Sk7J2067KEIOybueyGjOyEpDog64W866y46rO17J6lIDMNCiA4NzBcLCDqsoDsnYAg7Jew6rWs7IukXCwg67OE7J20IOyCrOudvOynhCDsi5zrjIBcblxu7L2Y7YWQ7LigICYg7LGE64SQOlxuLQ0KICBZb3VUdWJlOiDsm5TqsIDsnZgg66+47JWE65OkIChIaWRkZW4gU3RvY2tzKVxuLSDrhKTsnbTrsoQg67iU66Gc6re4OiDtmZwNCiDquLDssKjqsowg67Cx7IS46rmM7KeAICjrhbjsnbgg6rG06rCV6rSA66asKVxuLSDrhKTsnbTrsoQg67iU66Gc6re4OiDsm5QNCiDqsIDsnZgg66+47JWE65OkXG5cbuyVsTpcbi0gUGxhbnRDaGVjayAoR29vZ2xlIFBsYXkpXG5cblBlbiBOYW1lczog7IaU67OEIA0KIChTb2wgQnllb2wpXCwgTHlyYSBTLiBXb29kXG5Tb2NpYWw6IEBjYW5neW9uZzc3IChUaHJlYWRzKQ0KRU5EOlZDQVJEDQo=" class="btn primary"><svg aria-hidden="true" class="i add"><use href="#add"/></svg><span data-en="Save contact">연락처 저장</span></a>
 <details id="email-options">
 <summary class="btn"><svg aria-hidden="true" class="i mail"><use href="#mail"/></svg><span data-en="Email">이메일</span></summary>
 <div class="email-panel">
@@ -323,7 +320,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <a href="tel:+821022008231" title="한국" data-label="South Korea"><svg aria-hidden="true" class="i phone"><use href="#phone"/></svg><small>KR</small>+82 10 2200 8231<span class="clock"><svg aria-hidden="true" class="i clock"><use href="#clock"/></svg><time data-tz="Asia/Seoul"></time></span></a>
 <a href="tel:+64275178379" title="뉴질랜드" data-label="New Zealand"><svg aria-hidden="true" class="i phone"><use href="#phone"/></svg><small>NZ</small>+64 27 517 8379<span class="clock"><svg aria-hidden="true" class="i clock"><use href="#clock"/></svg><time data-tz="Pacific/Auckland"></time></span></a>
 </div>
-<div class="networks"><a href="https://www.linkedin.com/in/jonny-lim-136bb644" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" class="i out"><use href="#out"/></svg></a><a href="https://www.threads.com/@cangyong77" target="_blank" rel="noopener noreferrer">Threads <svg aria-hidden="true" class="i out"><use href="#out"/></svg></a></div>
+<div class="networks"><a href="https://solbyeolsigan.com/" target="_blank" rel="noopener noreferrer"><span data-en="Website">홈페이지</span> <svg aria-hidden="true" class="i out"><use href="#out"/></svg></a><a href="https://www.linkedin.com/in/jonny-lim-136bb644" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" class="i out"><use href="#out"/></svg></a><a href="https://www.threads.com/@cangyong77" target="_blank" rel="noopener noreferrer">Threads <svg aria-hidden="true" class="i out"><use href="#out"/></svg></a></div>
 </section>
 <section class="shelf">
 <div class="tabbar" role="tablist" aria-label="작품과 활동 / Work">
@@ -335,13 +332,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div role="tabpanel" id="books" aria-labelledby="t1">
 <h2 data-en="Books">출간 도서</h2>
 <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012066480" target="_blank" rel="noopener noreferrer" class="work">
-<span aria-hidden="true" class="cover one">47</span>
-<span><span class="title">마흔일곱, 삶의 지도를 바꾸다</span><span class="desc" data-en="Kyobo Book Centre · Korean">교보문고</span></span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
+<span aria-hidden="true" class="cover"><img alt="" src="https://solbyeolsigan.com/essay.jpg"/></span>
+<span><span class="title">마흔일곱, 삶의 지도를 바꾸다!</span><span class="desc" data-en="Kyobo Book Centre · Korean">교보문고</span></span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
 <a href="https://www.amazon.com.au/dp/B0FNLFDKGD" target="_blank" rel="noopener noreferrer" class="work">
-<span aria-hidden="true" class="cover two">47<svg viewBox="0 0 42 57"><g fill="none" stroke="#ffdeb0" stroke-width=".6"><path d="M-3 49Q9 30 18 36T45 25M-3 52Q9 33 18 39T45 28M-3 55Q9 36 18 42T45 31M-3 58Q9 39 18 45T45 34M-3 61Q9 42 18 48T45 37M-3 64Q9 45 18 51T45 40M-3 67Q9 48 18 54T45 43"/></g></svg></span>
-<span><span class="title">Forty-Seven: Rewriting the Map of Life</span><span class="desc">Amazon</span></span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
+<span aria-hidden="true" class="cover"><img alt="" src="https://solbyeolsigan.com/forty-seven.jpg"/></span>
+<span><span class="title">Forty-Seven: Rewriting Life’s Map</span><span class="desc">Amazon</span></span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
 <a href="https://www.amazon.com.au/dp/B0GXMW7QVY" target="_blank" rel="noopener noreferrer" class="work">
-<span aria-hidden="true" class="cover three"><svg viewBox="0 0 42 57" fill="#ffefcf"><path d="M25 9q.4 7 5 7-4.6 0-5 7-.4-7-5-7 4.6 0 5-7"/><circle cx="8" cy="18" r=".7"/><circle cx="13" cy="27" r=".6"/><circle cx="35" cy="6" r=".5"/><circle cx="32" cy="30" r=".8"/><circle cx="13" cy="9" r=".4"/><circle cx="18" cy="31" r=".5"/><path d="M0 50q25-15 42-5v12H0" fill="#0f2335"/><path d="M0 50q25-15 42-5" fill="none" stroke="#ffdfaa"/></svg></span>
+<span aria-hidden="true" class="cover"><img alt="" src="https://solbyeolsigan.com/stars.jpg"/></span>
 <span><span class="title">The Age When Stars Disappeared</span><span class="desc">Season 1: To Space · Amazon Kindle</span></span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
 <h2 data-en="Naver Web Novels · Korean">네이버 웹소설</h2>
 <a class="work web" href="https://novel.naver.com/best/list?novelId=1208494"><span class="no">01</span><span class="title">논문공장 3870</span><svg aria-hidden="true" class="i arr"><use href="#out"/></svg></a>
